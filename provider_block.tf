@@ -16,16 +16,17 @@ provider "aws" {
 }
 
 terraform {
-  required_version = "1.17.2"
+  required_version = "1.17.1"
 
   cloud {
 
     organization = "maya-diana"
 
     workspaces {
-      name = "Teflon_cloudOps"
+      name = "terraform_cloud"
     }
   }
 }
+
 
 
